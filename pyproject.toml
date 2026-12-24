@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "readme-rot"
+version = "1.0.0"
+description = "Find the parts of your README that stopped being true"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+
+[project.scripts]
+readme-rot = "readme_rot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
